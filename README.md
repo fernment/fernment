@@ -1,7 +1,8 @@
 # ferment
 ![](https://komarev.com/ghpvc/?username=fernment&abbreviated=true&label=views&style=plastic&color=ffeeab)  <- most of these r me cause im a perfectionist
-https://colormytree.me/2026/01M8TSFXHV3T7TBJYHJ9E987WC send me smth jolly <3 
 
+
+https://colormytree.me/2026/01M8TSFXHV3T7TBJYHJ9E987WC send me smth jolly <3 
 
 Hihi hello im Ferneve or Fern or Neve yayaya :3 Think of me as a vampire, I will not do anything unless invited to. This includes talking,, I will rarely ever try to talk to someone first unless we are established friends                                                                                                                                        
 >I only rp with friends, and I can get uncomfortable when new people act overly familiar with me. I'm an aroace lesbian and I use mirror pronouns!! (if confused on how to use them, go to my strawpage and gimmick gallery.) DO NOT get me started on how much I hate how society views love because I will never stop talking                  
